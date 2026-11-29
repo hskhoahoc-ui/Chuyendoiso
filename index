@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GIẢI PHÁP CHUYỂN ĐỔI SỐ TRONG ĐÀO TẠO-SÁT HẠCH</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: linear-gradient(135deg, #eef4ff 0%, #f8fafc 100%);
+      color: #1e293b;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .main-wrapper {
+      width: 100%;
+      max-width: 720px;
+      margin: auto;
+      padding: 28px 16px 40px 16px;
+    }
+
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 32px 24px;
+      box-shadow: 0 10px 30px rgba(13, 71, 161, 0.1);
+      border: 1px solid #dbeafe;
+    }
+
+    .page-title {
+      color: #002b7f;
+      font-size: clamp(20px, 4vw, 30px);
+      font-weight: 800;
+      text-align: center;
+      line-height: 1.35;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+      letter-spacing: 0.3px;
+    }
+
+    .link-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .link-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      background: #f0f6ff;
+      color: #003399;
+      border: 2px solid #93c5fd;
+      border-radius: 12px;
+      padding: 18px 20px;
+      font-size: clamp(16px, 2.5vw, 19px);
+      font-weight: 700;
+      transition: all 0.2s ease;
+      min-height: 58px;
+    }
+
+    .link-item:hover,
+    .link-item:focus {
+      background: #0d47a1;
+      color: #ffffff;
+      border-color: #0d47a1;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 16px rgba(13, 71, 161, 0.2);
+    }
+
+    .link-arrow {
+      font-size: 20px;
+      font-weight: bold;
+      margin-left: 12px;
+      flex-shrink: 0;
+    }
+
+    .footer-marquee {
+      width: 100%;
+      background: #b91c1c;
+      padding: 10px 0;
+      border-top: 2px solid #ffffff;
+      overflow: hidden;
+    }
+
+    .marquee-text {
+      color: #dc2626;
+      font-size: clamp(16px, 3vw, 22px);
+      font-weight: 900;
+      letter-spacing: 0.8px;
+      text-shadow:
+        -1.5px -1.5px 0 #ffffff,
+         1.5px -1.5px 0 #ffffff,
+        -1.5px  1.5px 0 #ffffff,
+         1.5px  1.5px 0 #ffffff,
+         0px    1.5px 0 #ffffff,
+         0px   -1.5px 0 #ffffff,
+         1.5px  0px    0 #ffffff,
+        -1.5px  0px    0 #ffffff;
+    }
+
+    @media (min-width: 640px) {
+      .card {
+        padding: 40px 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="main-wrapper">
+    <section class="card">
+      <h1 class="page-title">GIẢI PHÁP CHUYỂN ĐỔI SỐ TRONG ĐÀO TẠO-SÁT HẠCH</h1>
+
+      <nav class="link-list" aria-label="Danh sách liên kết">
+      
+        <a class="link-item" href="https://quanlydt-sh.onrender.com" target="_blank" rel="noopener noreferrer">
+          <span>Giải pháp chuyển đổi số toàn diện</span>
+          <span class="link-arrow">&#8594;</span>
+        </a>
+
+        <a class="link-item" href="https://drive.google.com/file/d/1b-9CgjFG-xCIjG53CzPWW-33Hf-gfVfb/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+          <span>Hướng dẫn sử dụng</span>
+          <span class="link-arrow">&#8594;</span>
+        </a>
+
+       
+        <a class="link-item" href="https://drive.google.com/file/d/1kfHRCpVy1EO5ZOjy_zJvCcIZOhIWHjar/view?usp=drive_link" target="_blank" rel="noopener noreferrer">
+          <span>Cơ sở dữ liệu mẫu</span>
+          <span class="link-arrow">&#8594;</span>
+        </a>
+      </nav>
+    </section>
+  </main>
+
+  <footer class="footer-marquee">
+    <marquee behavior="scroll" direction="left" scrollamount="6">
+      <span class="marquee-text">CHÚNG TÔI RẤT HANH HÂN HẠNH PHỤC VỤ QUÝ TRUNG TÂM</span>
+    </marquee>
+  </footer>
+
+</body>
+</html>
